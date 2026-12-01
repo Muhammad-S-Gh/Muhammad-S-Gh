@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Muhammad Sayyah Ghunaim — Backend Engineer" width="100%" />
+  <img src="./assets/profile-banner-engineer.svg" alt="Muhammad Sayyah Ghunaim — Backend Engineer" width="100%" />
 </p>
 
 <p align="center">
