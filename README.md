@@ -32,7 +32,6 @@ Developed an AI-powered basketball coach using computer vision for pose and shoo
 
 **Stack:** Python · FastAPI · OpenCV · MediaPipe · Expert system  
 **Live demo:** [swishy-front.vercel.app](https://swishy-front.vercel.app/)  
-**Repository:** Not verified; no matching project repository was found under this profile.
 
 ## Technical Skills
 
