@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Muhammad S. Ghunaim — Backend Developer" width="100%" />
+  <img src="./assets/profile-banner.svg" alt="Muhammad Sayyah Ghunaim — Backend Developer" width="100%" />
 </p>
 
 <p align="center">
@@ -76,12 +76,12 @@ Basketball coaching project using computer vision for pose and shooting detectio
 ## GitHub activity
 
 <p align="center">
-  <img height="165" src="https://raw.githubusercontent.com/Muhammad-S-Gh/Muhammad-S-Gh/output/github-stats.svg" alt="GitHub profile statistics" />
-  <img height="165" src="https://raw.githubusercontent.com/Muhammad-S-Gh/Muhammad-S-Gh/output/top-langs.svg" alt="Most-used public repository languages" />
+  <img height="165" src="./assets/generated/github-stats.svg" alt="GitHub profile statistics" />
+  <img height="165" src="./assets/generated/top-langs.svg" alt="Most-used public repository languages" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Muhammad-S-Gh/Muhammad-S-Gh/output/github-contribution-grid-snake.svg" alt="Animated visualization of the GitHub contribution graph" />
+  <img src="./assets/generated/github-contribution-grid-snake.svg" alt="Animated visualization of the GitHub contribution graph" />
 </p>
 
 ## Education
