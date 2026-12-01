@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Muhammad Sayyah Ghunaim — Backend Developer" width="100%" />
+  <img src="./assets/profile-banner.svg" alt="Muhammad Sayyah Ghunaim — Backend Engineer" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1100&amp;color=5EEAD4&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Backend+Developer;Building+reliable+APIs;Node.js+%C2%B7+TypeScript+%C2%B7+NestJS+%C2%B7+Laravel" alt="Animated introduction: Backend Developer, building reliable APIs with Node.js, TypeScript, NestJS, and Laravel" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1100&amp;color=5EEAD4&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Backend+Engineer;Building+reliable+APIs;Node.js+%C2%B7+TypeScript+%C2%B7+NestJS+%C2%B7+Laravel" alt="Animated introduction: Backend Engineer, building reliable APIs with Node.js, TypeScript, NestJS, and Laravel" />
 </p>
 
 <p align="center">
-  Backend Developer focused on building web applications and REST APIs with
+  Backend Engineer focused on building web applications and REST APIs with
   <strong>Node.js, TypeScript, NestJS, PHP, and Laravel</strong>.
   My project work includes database design, authentication, payment integrations,
   asynchronous processing, and performance monitoring.
