@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title description">
+  <title id="title">Muhammad S. Ghunaim — Backend Developer</title>
+  <desc id="description">A dark navy banner with teal and blue gradients, subtle network lines, and backend engineering typography.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08111f"/>
+      <stop offset="0.58" stop-color="#111c31"/>
+      <stop offset="1" stop-color="#102a35"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#9fb4ca" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#14b8a6" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="340" rx="26" fill="url(#background)"/>
+  <rect width="1200" height="340" rx="26" fill="url(#grid)"/>
+  <ellipse cx="1040" cy="112" rx="300" ry="240" fill="url(#glow)"/>
+  <g fill="none" stroke="url(#accent)" stroke-opacity=".45" stroke-width="1.5">
+    <path d="M820 62h80l32 32h110"/>
+    <path d="M886 152h86l34-34h120"/>
+    <path d="M840 244h120l34-34h130"/>
+    <path d="M1010 94v58m-42 0v58m12-92v92"/>
+  </g>
+  <g fill="#5eead4">
+    <circle cx="820" cy="62" r="4"/>
+    <circle cx="1042" cy="94" r="4"/>
+    <circle cx="972" cy="152" r="4"/>
+    <circle cx="1020" cy="210" r="4"/>
+    <circle cx="1124" cy="210" r="4"/>
+  </g>
+  <rect x="76" y="72" width="5" height="196" rx="2.5" fill="url(#accent)"/>
+  <text x="112" y="119" fill="#a5f3e7" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="700" letter-spacing="4">BACKEND DEVELOPER</text>
+  <text x="108" y="184" fill="#f1f5f9" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="48" font-weight="700">Muhammad S. Ghunaim</text>
+  <text x="112" y="225" fill="#b9c7d8" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="20">Node.js  ·  TypeScript  ·  NestJS  ·  Laravel</text>
+  <text x="112" y="270" fill="#8da2b8" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14" letter-spacing="2">APIs  /  DATA  /  INTEGRATIONS</text>
+</svg>
