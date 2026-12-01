@@ -76,8 +76,8 @@ Basketball coaching project using computer vision for pose and shooting detectio
 ## GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Muhammad-S-Gh&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub profile statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammad-S-Gh&amp;layout=compact&amp;langs_count=6&amp;theme=tokyonight&amp;hide_border=true" alt="Most-used public repository languages" />
+  <img height="165" src="https://raw.githubusercontent.com/Muhammad-S-Gh/Muhammad-S-Gh/output/github-stats.svg" alt="GitHub profile statistics" />
+  <img height="165" src="https://raw.githubusercontent.com/Muhammad-S-Gh/Muhammad-S-Gh/output/top-langs.svg" alt="Most-used public repository languages" />
 </p>
 
 <p align="center">
