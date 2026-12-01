@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title description">
-  <title id="title">Muhammad Sayyah Ghunaim — Backend Developer</title>
+  <title id="title">Muhammad Sayyah Ghunaim — Backend Engineer</title>
   <desc id="description">A dark navy banner with teal and blue gradients, subtle network lines, and backend engineering typography.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
@@ -36,7 +36,7 @@
     <circle cx="1124" cy="210" r="4"/>
   </g>
   <rect x="76" y="72" width="5" height="196" rx="2.5" fill="url(#accent)"/>
-  <text x="112" y="119" fill="#a5f3e7" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="700" letter-spacing="4">BACKEND DEVELOPER</text>
+  <text x="112" y="119" fill="#a5f3e7" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="700" letter-spacing="4">BACKEND ENGINEER</text>
   <text x="108" y="184" fill="#f1f5f9" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="44" font-weight="700">Muhammad Sayyah Ghunaim</text>
   <text x="112" y="225" fill="#b9c7d8" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="20">Node.js  ·  TypeScript  ·  NestJS  ·  Laravel</text>
   <text x="112" y="270" fill="#8da2b8" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14" letter-spacing="2">APIs  /  DATA  /  INTEGRATIONS</text>
