@@ -35,6 +35,15 @@ I'm currently pursuing a **Bachelor's degree in Information Technology Engineeri
 
 ---
 
+## Selected Projects
+
+- [Wetube](https://github.com/Muhammad-S-Gh/Wetube) — Laravel video-sharing platform with asynchronous video processing and a Docker-based monitoring stack.
+- [Medium Clone API](https://github.com/Muhammad-S-Gh/Medium-Clone) — NestJS and PostgreSQL REST API with JWT authentication, article feeds, favorites, profiles, and follows.
+- [Laravel Socket.IO](https://github.com/Muhammad-S-Gh/Laravel-Socket-io) — Real-time chat tutorial comparing direct HTTP communication with Redis Pub/Sub.
+- [Senet Game](https://github.com/Muhammad-S-Gh/Senet-Game) — Python board game with an AI opponent using expectiminimax search.
+
+---
+
 ## 🧰 Tech Stack
 
 ### Backend
